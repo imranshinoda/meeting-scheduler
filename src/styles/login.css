@@ -1,0 +1,39 @@
+.login-container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.login-card{
+
+    width:450px;
+
+    padding:10px;
+
+}
+
+.login-title{
+
+    color:#1B5E20;
+
+    text-align:center;
+
+}
+
+.login-subtitle{
+
+    text-align:center;
+
+    margin-top:10px !important;
+
+    margin-bottom:20px !important;
+
+    color:#666;
+
+}

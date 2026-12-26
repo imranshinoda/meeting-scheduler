@@ -1,0 +1,59 @@
+/*
+------------------------------------------
+Global Styles
+------------------------------------------
+*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+
+    height:100%;
+
+}
+
+body{
+
+    font-family:
+
+        "Segoe UI",
+
+        Tahoma,
+
+        Geneva,
+
+        Verdana,
+
+        sans-serif;
+
+    background:#EEF6F0;
+
+}
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+.page-container{
+
+    padding:30px;
+
+}
+
+.page-title{
+
+    margin-bottom:25px;
+
+    color:#1B5E20;
+
+}

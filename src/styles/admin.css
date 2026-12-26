@@ -1,0 +1,23 @@
+.admin-page{
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+.admin-title{
+
+    color:#1B5E20;
+
+    margin-bottom:8px !important;
+
+}
+
+.admin-subtitle{
+
+    color:#666;
+
+    margin-bottom:20px !important;
+
+}

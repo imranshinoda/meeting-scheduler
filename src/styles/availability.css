@@ -1,0 +1,67 @@
+.availability-page{
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+.summary-card{
+
+    margin-bottom:25px;
+
+}
+
+.slot-card{
+
+    margin-top:25px;
+
+}
+
+.slot-item{
+
+    padding:15px;
+
+    border-bottom:1px solid #E0E0E0;
+
+}
+
+.summary-card{
+
+    margin-bottom:30px;
+
+}
+
+.slot-card{
+
+    margin-top:20px;
+
+}
+
+.slot-card .MuiCard-root{
+
+    transition:0.2s;
+
+}
+
+.slot-card .MuiCard-root:hover{
+
+    transform:scale(1.03);
+
+}
+
+.slot-card{
+
+    margin-top:25px;
+
+}
+
+.continue-button{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:30px;
+
+}

@@ -1,0 +1,323 @@
+/*
+=====================================================================
+
+Room Blocking Page Styles
+
+Theme
+
+Enterprise
+Green
+Responsive
+
+=====================================================================
+*/
+
+.room-blocking-page{
+
+    max-width:1300px;
+
+    margin:0 auto;
+
+    padding:20px;
+
+}
+
+/*
+-----------------------------------------------------
+
+Page Heading
+
+-----------------------------------------------------
+*/
+
+.room-blocking-page h4{
+
+    color:#1B5E20;
+
+    font-weight:600;
+
+}
+
+/*
+-----------------------------------------------------
+
+Toolbar Card
+
+-----------------------------------------------------
+*/
+
+.room-blocking-page .MuiCard-root{
+
+    border-radius:10px;
+
+}
+
+/*
+-----------------------------------------------------
+
+Maintenance Table
+
+-----------------------------------------------------
+*/
+
+.maintenance-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+
+}
+
+.maintenance-table thead{
+
+    background:#E8F5E9;
+
+}
+
+.maintenance-table th{
+
+    padding:14px;
+
+    text-align:left;
+
+    font-weight:600;
+
+    color:#1B5E20;
+
+    border-bottom:2px solid #C8E6C9;
+
+}
+
+.maintenance-table td{
+
+    padding:14px;
+
+    border-bottom:1px solid #EEEEEE;
+
+}
+
+.maintenance-table tbody tr:hover{
+
+    background:#FAFAFA;
+
+}
+
+/*
+-----------------------------------------------------
+
+No Data Message
+
+-----------------------------------------------------
+*/
+
+.no-maintenance{
+
+    text-align:center;
+
+    padding:40px;
+
+    color:#757575;
+
+    font-style:italic;
+
+}
+
+/*
+-----------------------------------------------------
+
+Action Buttons
+
+-----------------------------------------------------
+*/
+
+.block-room-button{
+
+    height:56px;
+
+}
+
+.unblock-button{
+
+    min-width:110px;
+
+}
+
+/*
+-----------------------------------------------------
+
+Cards
+
+-----------------------------------------------------
+*/
+
+.room-blocking-page .MuiCard-root{
+
+    margin-bottom:24px;
+
+}
+
+/*
+-----------------------------------------------------
+
+Snackbar
+
+-----------------------------------------------------
+*/
+
+.MuiSnackbar-root{
+
+    bottom:30px;
+
+}
+
+/*
+-----------------------------------------------------
+
+Material Text Fields
+
+-----------------------------------------------------
+*/
+
+.room-blocking-page .MuiTextField-root{
+
+    width:100%;
+
+}
+
+/*
+-----------------------------------------------------
+
+Responsive
+
+-----------------------------------------------------
+*/
+
+@media (max-width:900px){
+
+    .room-blocking-page{
+
+        padding:12px;
+
+    }
+
+    .maintenance-table{
+
+        display:block;
+
+        overflow-x:auto;
+
+        white-space:nowrap;
+
+    }
+
+    .block-room-button{
+
+        width:100%;
+
+    }
+
+}
+
+/*
+-----------------------------------------------------
+
+Dark Header Shadow
+
+-----------------------------------------------------
+*/
+
+.maintenance-table thead tr{
+
+    box-shadow:0 2px 4px rgba(0,0,0,0.08);
+
+}
+
+/*
+-----------------------------------------------------
+
+Hover Effect
+
+-----------------------------------------------------
+*/
+
+.maintenance-table tbody tr{
+
+    transition:0.2s;
+
+}
+
+.maintenance-table tbody tr:hover{
+
+    transform:scale(1.002);
+
+}
+
+/*
+-----------------------------------------------------
+
+Status Colors
+
+Reserved for future enhancements.
+
+-----------------------------------------------------
+*/
+
+.status-blocked{
+
+    color:#D32F2F;
+
+    font-weight:bold;
+
+}
+
+.status-active{
+
+    color:#2E7D32;
+
+    font-weight:bold;
+
+}
+
+/*
+-----------------------------------------------------
+
+Reason Column
+
+-----------------------------------------------------
+*/
+
+.reason-column{
+
+    max-width:320px;
+
+    word-wrap:break-word;
+
+}
+
+/*
+-----------------------------------------------------
+
+Utility Classes
+
+-----------------------------------------------------
+*/
+
+.mt-20{
+
+    margin-top:20px;
+
+}
+
+.mt-30{
+
+    margin-top:30px;
+
+}
+
+.text-center{
+
+    text-align:center;
+
+}

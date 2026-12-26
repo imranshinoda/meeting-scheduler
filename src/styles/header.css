@@ -1,0 +1,21 @@
+.app-header{
+
+    background:#1B5E20 !important;
+
+}
+
+.header-title{
+
+    font-weight:600;
+
+}
+
+.header-user{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}

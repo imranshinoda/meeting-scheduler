@@ -1,0 +1,33 @@
+.my-bookings-page{
+
+    max-width:1300px;
+
+    margin:auto;
+
+}
+
+.booking-table-card{
+
+    margin-top:20px;
+
+}
+
+.booking-toolbar{
+
+    margin-bottom:20px;
+
+}
+
+.MuiDataGrid-columnHeaders{
+
+    background:#F5F5F5;
+
+    font-weight:bold;
+
+}
+
+.booking-dialog{
+
+    min-width:400px;
+
+}

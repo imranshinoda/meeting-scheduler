@@ -1,0 +1,51 @@
+.dashboard-page{
+
+    width:100%;
+
+    max-width:1150px;
+
+}
+
+.dashboard-title{
+
+    color:#1B5E20;
+
+    margin-bottom:30px !important;
+
+}
+
+.stats-container{
+
+    margin-bottom:30px;
+
+}
+
+.booking-card{
+
+    width:100%;
+
+    margin-top:30px;
+
+}
+
+.stats-box{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.booking-card{
+
+    margin-top:20px;
+
+}
+
+.dashboard-form{
+
+    margin-top:25px;
+
+}

@@ -1,0 +1,19 @@
+.sidebar{
+
+    width:240px;
+
+}
+
+.sidebar .MuiDrawer-paper{
+
+    width:240px;
+
+    box-sizing:border-box;
+
+}
+
+.sidebar-item{
+
+    margin-top:4px;
+
+}

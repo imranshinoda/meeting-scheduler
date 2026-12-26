@@ -1,0 +1,19 @@
+.booking-success-page{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.booking-success-buttons{
+
+    margin-top:30px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+}

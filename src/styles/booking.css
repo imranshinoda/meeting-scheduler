@@ -1,0 +1,41 @@
+.booking-page{
+
+    max-width:1000px;
+
+    margin:auto;
+
+}
+
+.booking-form-card{
+
+    margin-top:25px;
+
+}
+
+.booking-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:30px;
+
+}
+
+.booking-form-card{
+
+    margin-top:25px;
+
+}
+
+.booking-buttons{
+
+    margin-top:35px;
+
+    display:flex;
+
+    justify-content:center;
+
+}

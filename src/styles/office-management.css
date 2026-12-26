@@ -1,0 +1,23 @@
+.office-page{
+
+    max-width:1300px;
+
+    margin:auto;
+
+}
+
+.office-toolbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:20px;
+
+}
+
+.office-grid{
+
+    margin-top:20px;
+
+}

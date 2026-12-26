@@ -1,0 +1,15 @@
+.app-footer{
+
+    background:#1B5E20;
+
+    color:white;
+
+    height:45px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
