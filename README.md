@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Meeting Room Booking System --- Frontend
 
 React/Vite user interface for employee room booking and administrator
@@ -386,3 +387,7 @@ Production checklist:
 -   [ ] Mock LDAP versus real LDAP mode.
 -   [ ] Exact API paths and response shapes for all services.
 -   [ ] Production hosting and CI/CD process.
+=======
+# meeting-scheduler
+Front End in ReactJS of Meeting Booking application
+>>>>>>> c625ffe19ebc193f4f67f6cf95841820d6026a90
