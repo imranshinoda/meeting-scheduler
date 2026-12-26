@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Meeting Room Booking System --- Frontend
 
 React/Vite user interface for employee room booking and administrator
@@ -390,4 +389,3 @@ Production checklist:
 =======
 # meeting-scheduler
 Front End in ReactJS of Meeting Booking application
->>>>>>> c625ffe19ebc193f4f67f6cf95841820d6026a90
